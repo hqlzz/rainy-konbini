@@ -1,2 +1,17 @@
-# rainy-konbini
-Interactive Three.js miniature of a cozy Japanese convenience-store corner in a rainy night.
+# 雨の月見坂 · にゃんマート
+
+一个可自由观察的日式动画雨夜街角微缩场景。场景由 Three.js 程序化建模，包含透明橱窗和充实店内、原创猫咪便利店招牌、饮料自动贩卖机、自行车、伞架、街灯电线、交通信号、雨滴、涟漪以及动态积水反射。无界面叠层，画面仅呈现 3D 小景。
+
+## 运行
+
+需要 Node.js。首次在 rainmart 目录安装依赖，然后运行本地服务。
+
+```powershell
+npm install
+npm start
+```
+
+在浏览器打开 http://127.0.0.1:4173
+
+鼠标左键拖动旋转，滚轮缩放，右键拖动平移。触摸设备支持拖动和双指缩放。
+
