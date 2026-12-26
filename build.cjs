@@ -1,0 +1,6 @@
+const esbuild=require('esbuild')
+const fs=require('fs')
+fs.rmSync('dist',{recursive:true,force:true})
+fs.mkdirSync('dist',{recursive:true})
+fs.copyFileSync('index.html','dist/index.html')
+esbuild.buildSync({entryPoints:['main.js'],outfile:'dist/main.js',bundle:true,format:'esm',minify:true})

@@ -1,0 +1,1 @@
+{"name":"rainmart","version":"1.0.0","scripts":{"start":"node serve.cjs","build":"node build.cjs"},"dependencies":{"esbuild":"^0.25.5","playwright-core":"^1.52.0","three":"^0.174.0"}}
